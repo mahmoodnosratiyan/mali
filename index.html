@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>مالی من</title>
+  <meta name="theme-color" content="#f2f4f9">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="مالی من">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" aria-live="polite"><p class="empty">در حال بارگذاری…</p></main>
+  <nav id="nav" hidden>
+    <a href="#/home" data-r="home"><span>⌂</span>خانه</a>
+    <a href="#/tx/expense" data-r="tx"><span>⇅</span>دخل‌وخرج</a>
+    <button class="fab" data-action="quick" aria-label="ثبت سریع">＋</button>
+    <a href="#/due/month" data-r="due"><span>▦</span>سررسیدها</a>
+    <a href="#/more" data-r="more"><span>≡</span>بیشتر</a>
+  </nav>
+  <div id="toast" role="status"></div>
+  <noscript>برای اجرای برنامه، JavaScript باید فعال باشد.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
